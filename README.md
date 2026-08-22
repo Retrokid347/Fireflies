@@ -1,5 +1,5 @@
 
-> Open this page at [https://retrokid347.github.io/microbit-fireflies/](https://retrokid347.github.io/microbit-fireflies/)
+> Open this page at [https://retrokid347.github.io/microbit-fireflies/](https://retrokid347.github.io/Fireflies/)
 
 ## Use as Extension
 
